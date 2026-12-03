@@ -221,6 +221,19 @@
       "locked": false,
       "node_id": "I_kwDOVLzLjM8AAAABjefpVw",
       "body_edited_at": "2026-11-29T06:36:47Z"
+    },
+    "18": {
+      "number": 18,
+      "user": {
+        "id": 20161415
+      },
+      "body": "{\"kind\":\"hunt-shared-schedule-v1\",\"channelKey\":\"749bcb14d1864bc585e14457b1e570365309a23c7023af3bdd4262e7ce3e694b\",\"operationId\":\"07db64179447410a9b6dd0a5ce471feb\",\"item\":{\"id\":\"3c81a9e3c5a5464f989024967b28f4a3\",\"version\":1,\"createdAt\":\"2026-12-02T16:13:40.1968702+00:00\",\"expiresAt\":\"2027-06-03T01:13:40.1968702+09:00\",\"deleted\":false,\"nonce\":\"PFrT/XFLMX/krW9H\",\"ciphertext\":\"BlHQG9WMNQNYUW\\u002Bmr1QAr99jwClCenxUzSre7OtWwV\\u002BXZcGRR27sAwNCWBGa\\u002B/7kmfwiuLvdJUnMneov4n7fgmnxnSGMW1/WIGpU5nDtrcjd6xs0WG4V6sCdQaZSkuy7yV6ZtTeoyvuspABl\\u002BJyRt72eBvjQjA6D3OhVnVCwYYGyO9CjWPz24hNnZgr/IRb4ILREefVzpE8IeyJHMAWj4kj\\u002BxC5RdYzcnrlxopeB9wSsVI0xmczO/oAUh6yhxuSb0RhtWpS061LHyKc8VXzR0RRfwFm1VIWriyaTaG6xGFNIiIWZVVwv/1qhg8BcQvXh9bY/iQNQtxR0ZWWVcD\\u002B7\\u002BwLQ\\u002BOQ0pujj1IUsKEdkx5ym1C4/fe52CscoP8NkqZ8xmF8WLPKBPStH\",\"tag\":\"a9LD/eshkOmpRLb36TZnvQ==\"},\"masterBox\":\"G0XABwmHeUKjuTRX/49qZM0XY/b\\u002B1f8BKURr1asshJz3XMOf9scDbkP/g3APNAGTk\\u002BmYTwWTWSEfEZ\\u002BjbbJmduW3S7SLPvRZuHplGw\\u002BTYX8EF7sjIFyM9FbYL4g24i6maH4yRfKyTHDYVXljgHAjidDGzEsj1qU1E5VuOWSOUf7WhF2RhIbOiUttQ7fIkOvwQXmj8HQ6q5xbwyIeuLd9qbzvDxsY2Vbw/oqnC0euKchXBjg300aOizjkkTs2zluI\\u002BHbb/lOAW0\\u002BkyQMwyd6oBPzaxpTxF3Ko5ODxUaDI7TyJ4yAd7rMBWTrdo0pH0TPycXXGzVCc6Z1PM9E9g1MFSDlYyopIbxt0YRv\\u002BLZVHTeKToK4RMWn7vva8M3CH7jNHuFQEB9SaVUhvCXgwVuLDzVUOorNIKds1w3pUyDVR58IMIYKONJ7l9uiqbhtzl0cx87UK7TsCtxOj/Z/EKkfu84zTArPImX5O49nBN5eW61c9HnKIohk6nbPPQG3wO/RN\"}",
+      "created_at": "2026-12-02T16:13:42Z",
+      "updated_at": "2026-12-02T16:13:42Z",
+      "state": "open",
+      "locked": false,
+      "node_id": "I_kwDOVLzLjM8AAAABkkr6BQ",
+      "body_edited_at": null
     }
   }
 }
